@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday Selam",
+  "description": "An immersive, beautifully crafted interactive 3D birthday surprise book with music, particle effects, and secret letters for Selam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
